@@ -190,7 +190,7 @@ p{margin:0 0 1em}
 
   .hero-grid{grid-template-columns:1fr;gap:0;padding:32px 0 40px}
   .hero h1{font-size:46px;margin-bottom:20px}
-  .hero-media{order:-1;margin:0 auto 22px;max-width:280px}
+  .hero-media{order:-1;margin:0 auto 22px;width:100%;max-width:280px}
   .hero-media figcaption{display:none}
   .hero .lead{font-size:17px}
   .actions{margin-top:22px;gap:12px}
@@ -204,8 +204,9 @@ p{margin:0 0 1em}
   .kept-media img{position:static;width:100%;height:auto;aspect-ratio:4/3;object-position:50% 52%}
   .kept-copy h3{font-size:32px}
 
-  .split{grid-template-columns:1fr;height:auto}
-  .split-media{aspect-ratio:4/3}
+  .split{grid-template-columns:1fr;min-height:0;height:auto}
+  .split-media{width:100%;aspect-ratio:auto}
+  .split-media img{position:static;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
   .split-copy-left,.split-copy-right{padding:40px 20px 44px}
   .split-inner{max-width:none}
   .split-copy h2{font-size:38px;margin-bottom:18px}
